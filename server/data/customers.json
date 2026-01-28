@@ -1,0 +1,50 @@
+{
+  "customers": [
+    {
+      "id": "19",
+      "name": "Mr. prajwal kadam",
+      "displayName": "Mr. prajwal kadam",
+      "companyName": "Cybaem Tech",
+      "email": "kadamprajwal2004@gmail.com",
+      "phone": "08483843538",
+      "workPhone": "08483843538",
+      "mobile": "09699720434",
+      "gstTreatment": "Registered Business - Regular",
+      "gstin": "",
+      "receivables": "0.00",
+      "avatar": "MR",
+      "pan": "",
+      "customerType": "business",
+      "status": "active",
+      "billingAddress": {
+        "street": "",
+        "city": "",
+        "state": "",
+        "country": "India",
+        "pincode": ""
+      },
+      "shippingAddress": {
+        "street": "",
+        "city": "",
+        "state": "",
+        "country": "India",
+        "pincode": ""
+      },
+      "currency": "INR",
+      "paymentTerms": "net_45",
+      "placeOfSupply": "27 - Maharashtra",
+      "taxPreference": "taxable",
+      "exemptionReason": "",
+      "portalStatus": "enabled",
+      "contactPersons": [],
+      "communicationPreferences": {
+        "invoiceReminders": false,
+        "recurringInvoiceAutoEmail": false,
+        "paymentReceipts": false,
+        "portalNotifications": false
+      },
+      "createdAt": "2026-01-23T05:12:00.284Z"
+    }
+  ],
+  "nextCustomerId": 20
+}
